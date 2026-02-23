@@ -1,0 +1,18 @@
+{
+  "name": "dynamic-resources",
+  "version": "1.0.0",
+  "description": "Example skill loaded from resources_discover",
+  "author": "OpenClaw Team",
+  "license": "MIT",
+  "created": "2026-02-23T11:48:26.753340",
+  "type": "extension-skill",
+  "files": [
+    "dynamic.md",
+    "dynamic.json",
+    "SKILL.md",
+    "index.ts"
+  ],
+  "file_count": 4,
+  "source": "OpenClaw Extension",
+  "location": "/opt/homebrew/Cellar/openclaw-cli/2026.2.21-2/libexec/lib/node_modules/openclaw/node_modules/@mariozechner/pi-coding-agent/examples/extensions"
+}
